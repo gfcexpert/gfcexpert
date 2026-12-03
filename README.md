@@ -6,7 +6,7 @@
 <h3 align="center">Fresh Fruits • Fair Farmer Value • All-India Supply • Global Export</h3>
 
 <p align="center">
-  <a href="https://ganrajfruitcompany.vercel.app/"><img src="https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-Visit_GFC-16803C?style=for-the-badge" alt="Official website"></a>
+  <a href="http://ganrajfruitcompany.vercel.app/"><img src="https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-Visit_GFC-16803C?style=for-the-badge" alt="Official website"></a>
   <a href="https://www.linkedin.com/in/ganraj-kale077a/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
   <a href="https://github.com/gfcexpert"><img src="https://img.shields.io/badge/GITHUB-Developer_Profile-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
 </p>
@@ -40,6 +40,7 @@ We aim to help farmers receive fair value for their produce and connect quality 
 | Export enquiries | International export opportunities |
 | Product focus | Quality citrus fruits and fresh produce |
 
+**Service:** Enquiries and coordination are available 24/7.  
 **Bulk enquiries:** We focus on bulk orders (typically 100 kg and above). Availability, grade, packing, destination and logistics are confirmed directly with the team.
 
 <p align="center">
@@ -78,7 +79,7 @@ Looking for quality Mosambi or bulk fruit supply?
 
 <p align="center">
   <a href="https://ganrajfruitcompany.vercel.app/"><img src="https://img.shields.io/badge/WEBSITE-ganrajfruitcompany.vercel.app-14532D?style=for-the-badge&logo=vercel&logoColor=white" alt="GFC website"></a>
-  <a href="https://www.instagram.com/ganrajfruitcompany/"><img src="https://img.shields.io/badge/INSTAGRAM-Ganraj_Fruit_Company-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.instagram.com/gfc_brothers0/"><img src="https://img.shields.io/badge/INSTAGRAM-Ganraj_Fruit_Company-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.youtube.com/@GFCBRO"><img src="https://img.shields.io/badge/YOUTUBE-GFCBRO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
