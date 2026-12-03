@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080f20"/><stop offset="1" stop-color="#102b3b"/></linearGradient><linearGradient id="n" x2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/></linearGradient><filter id="gl"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect width="1200" height="520" rx="28" fill="url(#bg)"/><text x="55" y="65" fill="#e2e8f0" font-family="Arial" font-size="32" font-weight="bold">NEURAL NETWORKS & INTELLIGENT SYSTEMS</text><text x="58" y="100" fill="#94a3b8" font-family="Arial" font-size="18">A visual map of the concepts I study and explore</text>
+<g stroke="#38bdf8" stroke-width="2.5" opacity=".34" fill="none">
+<path d="M150 190L400 150M150 190L400 250M150 190L400 350M150 310L400 150M150 310L400 250M150 310L400 350M400 150L650 190M400 150L650 300M400 250L650 190M400 250L650 300M400 350L650 190M400 350L650 300M650 190L900 245M650 300L900 245"/>
+</g>
+<g fill="#0e7490" stroke="#67e8f9" stroke-width="4"><circle cx="150" cy="190" r="27"/><circle cx="150" cy="310" r="27"/></g>
+<g fill="#065f46" stroke="#6ee7b7" stroke-width="4"><circle cx="400" cy="150" r="27"/><circle cx="400" cy="250" r="27"/><circle cx="400" cy="350" r="27"/></g>
+<g fill="#155e75" stroke="#67e8f9" stroke-width="4"><circle cx="650" cy="190" r="27"/><circle cx="650" cy="300" r="27"/></g>
+<circle cx="900" cy="245" r="42" fill="#047857" stroke="#a7f3d0" stroke-width="5"/>
+<g fill="#e2e8f0" font-family="Arial" font-size="18" text-anchor="middle"><text x="150" y="390">INPUT</text><text x="400" y="420">HIDDEN LAYERS</text><text x="650" y="370">LEARNED FEATURES</text><text x="900" y="320">OUTPUT</text></g>
+<g fill="#a5f3fc" font-family="Arial" font-size="17"><text x="1000" y="170">• Neurons & layers</text><text x="1000" y="205">• Weights & bias</text><text x="1000" y="240">• Activation functions</text><text x="1000" y="275">• Backpropagation</text><text x="1000" y="310">• Model evaluation</text></g>
+<text x="55" y="475" fill="#6ee7b7" font-family="Arial" font-size="20">MACHINE LEARNING  •  DEEP LEARNING  •  MODEL TRAINING</text></svg>
